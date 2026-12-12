@@ -386,3 +386,11 @@ If you find this project useful, please consider giving it a star! ⭐
 ---
 
 **Made with ❤️ for the audiobook community**
+
+
+## 🖥 Local Only
+This project is designed for local deployment.
+No official hosted service provided.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
